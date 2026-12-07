@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" fill="#263238">
+  <title>Mốc xử lý gibberellin (GA3) theo quy trình kinh nghiệm của nông trại: lần 1 khi chùm hoa nở khoảng 100%; lần 2 sau lần 1 khoảng 8–10 ngày tùy tình trạng đậu quả; tỉa quả khi quả non đường kính 0,5–1 cm</title>
+  <rect width="900" height="330" fill="#fbfaf3"/>
+  <text x="20" y="36" font-weight="800" fill="#1b5e20" font-size="22">Mốc xử lý hoa và tỉa quả (quy trình nông trại)</text>
+  <path d="M60 150 H860" stroke="#90a4ae" stroke-width="6" stroke-linecap="round"/>
+  <!-- mốc -->
+  <g>
+    <circle cx="150" cy="150" r="22" fill="#f2c94c" stroke="#b8860b" stroke-width="2"/>
+    <text x="150" y="157" text-anchor="middle" font-weight="800" fill="#5d4330">1</text>
+    <text x="150" y="98" text-anchor="middle" font-weight="700">Hoa nở ≈ 100%</text>
+    <text x="150" y="214" text-anchor="middle" font-weight="700" fill="#b26a00">Xử lý GA3 lần 1</text>
+  </g>
+  <g>
+    <circle cx="470" cy="150" r="22" fill="#f2c94c" stroke="#b8860b" stroke-width="2"/>
+    <text x="470" y="157" text-anchor="middle" font-weight="800" fill="#5d4330">2</text>
+    <text x="470" y="98" text-anchor="middle" font-weight="700">Quả non đã đậu</text>
+    <text x="470" y="214" text-anchor="middle" font-weight="700" fill="#b26a00">Xử lý GA3 lần 2</text>
+    <text x="470" y="240" text-anchor="middle" font-size="17" fill="#465d66">tùy tình trạng đậu quả</text>
+  </g>
+  <g>
+    <circle cx="760" cy="150" r="22" fill="#9ccc65" stroke="#558b2f" stroke-width="2"/>
+    <text x="760" y="157" text-anchor="middle" font-weight="800" fill="#1b5e20">✂</text>
+    <text x="760" y="98" text-anchor="middle" font-weight="700">Quả 0,5–1 cm</text>
+    <text x="760" y="214" text-anchor="middle" font-weight="700" fill="#1b5e20">Bắt đầu tỉa quả</text>
+  </g>
+  <!-- khoảng cách -->
+  <path d="M176 128 Q310 70 444 128" fill="none" stroke="#b26a00" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <rect x="246" y="54" width="128" height="32" rx="16" fill="#fff3e0" stroke="#e0a030"/>
+  <text x="310" y="77" text-anchor="middle" font-weight="800" fill="#b26a00">8–10 ngày</text>
+  <text x="20" y="284" font-size="17" fill="#465d66">Nồng độ, cách pha: theo hướng dẫn kỹ thuật, nhãn sản phẩm và quy định hiện hành;</text>
+  <text x="20" y="308" font-size="17" fill="#465d66">không dùng một công thức pha chung cho mọi điều kiện thời tiết hoặc mọi giống nho.</text>
+</svg>

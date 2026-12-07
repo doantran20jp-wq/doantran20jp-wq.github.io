@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Nhà màng trồng nho, tưới nhỏ giọt đến từng gốc">
+  <defs><clipPath id="c"><circle cx="100" cy="100" r="96"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dff0fa"/><stop offset="1" stop-color="#f4f9ec"/></linearGradient></defs>
+  <g clip-path="url(#c)">
+    <rect width="200" height="200" fill="url(#sky)"/>
+    <circle cx="156" cy="46" r="16" fill="#f3cf5a"/>
+    <path d="M0 150 Q50 128 100 140 T200 132 V200 H0Z" fill="#b9d98a"/>
+    <!-- nhà màng -->
+    <path d="M26 150 V96 Q100 34 174 96 V150Z" fill="#ffffff" opacity=".78" stroke="#9fb7c4" stroke-width="2.5"/>
+    <path d="M62 150 V74 M100 150 V58 M138 150 V74" stroke="#b9cbd4" stroke-width="2"/>
+    <!-- giàn nho -->
+    <path d="M34 108 H166" stroke="#6e8d4a" stroke-width="3"/>
+    <g fill="#5f9d32"><ellipse cx="48" cy="106" rx="12" ry="8"/><ellipse cx="76" cy="104" rx="13" ry="8"/><ellipse cx="104" cy="106" rx="12" ry="8"/><ellipse cx="130" cy="104" rx="13" ry="8"/><ellipse cx="156" cy="106" rx="11" ry="8"/></g>
+    <g fill="#a6d45a"><circle cx="62" cy="116" r="4"/><circle cx="68" cy="116" r="4"/><circle cx="65" cy="122" r="4"/><circle cx="118" cy="116" r="4"/><circle cx="124" cy="116" r="4"/><circle cx="121" cy="122" r="4"/></g>
+    <path d="M48 150 V110 M90 150 V110 M132 150 V110" stroke="#8a6a45" stroke-width="4" stroke-linecap="round"/>
+    <!-- ống tưới nhỏ giọt -->
+    <path d="M30 147 H170" stroke="#1c5d8c" stroke-width="3"/>
+    <g fill="#2f8fce"><path d="M48 152 q-4 6 0 8 q4-2 0-8Z"/><path d="M90 152 q-4 6 0 8 q4-2 0-8Z"/><path d="M132 152 q-4 6 0 8 q4-2 0-8Z"/></g>
+    <!-- lá xanh -->
+    <path d="M150 182 c0-22 14-34 34-36 c-2 20-14 34-34 36Z" fill="#2f6b2f"/>
+    <path d="M152 180 c8-10 16-18 28-30" stroke="#8cc63f" stroke-width="2" fill="none"/>
+  </g>
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#1d4a26" stroke-width="4"/>
+</svg>

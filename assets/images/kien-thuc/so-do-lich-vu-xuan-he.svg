@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" fill="#263238">
+  <title>Lịch chăm sóc chuẩn bị vụ Xuân Hè cho cây nho một năm tuổi trồng cách 2 m: đầu tháng 10 âm lịch bón phân nền mỗi gốc 20 kg phân chuồng hoai mục, 0,5 kg NPK 13-13-13, 1 kg lân Văn Điển; tưới đẫm và giữ ẩm 7–10 ngày, sau đó giảm hoặc dừng tưới có kiểm soát; bổ sung lân và kali qua rễ tổng cộng 3 lần; phun dinh dưỡng qua lá 4 lần từ 15/10 đến 15/12 âm lịch</title>
+  <rect width="900" height="560" fill="#fbfaf3"/>
+  <text x="20" y="36" font-weight="800" fill="#1b5e20" font-size="22">Chuẩn bị vụ Xuân Hè (cây 1 năm tuổi, cách 2 m)</text>
+  <text x="20" y="62" font-size="17" fill="#465d66">Mốc thời gian theo âm lịch · quy trình kinh nghiệm của nông trại, cần điều chỉnh theo vườn</text>
+  <!-- trục thời gian: tháng 10, 11, 12 âm lịch ; x 140 -> 860 ; 240 px / tháng -->
+  <g fill="#e8efe3" stroke="#c5d6c0"><rect x="140" y="84" width="240" height="40"/><rect x="380" y="84" width="240" height="40"/><rect x="620" y="84" width="240" height="40"/></g>
+  <g font-weight="700" fill="#1b5e20" text-anchor="middle"><text x="260" y="111">Tháng 10 âm</text><text x="500" y="111">Tháng 11 âm</text><text x="740" y="111">Tháng 12 âm</text></g>
+  <g stroke="#c5d6c0" stroke-dasharray="4 5"><path d="M140 124 V520M380 124 V520M620 124 V520M860 124 V520"/></g>
+  <!-- hàng 1: bón nền -->
+  <text x="20" y="178" font-weight="700" font-size="18">Bón nền</text>
+  <circle cx="156" cy="172" r="12" fill="#8d6748"/>
+  <text x="178" y="166" font-weight="700" fill="#5d4330" font-size="18">Đầu tháng 10: mỗi gốc</text>
+  <text x="178" y="188" font-size="17" fill="#5d4330">20 kg phân chuồng hoai · 0,5 kg NPK 13-13-13 · 1 kg lân Văn Điển</text>
+  <!-- hàng 2: nước -->
+  <text x="20" y="262" font-weight="700" font-size="18">Tưới</text>
+  <rect x="142" y="244" width="92" height="30" rx="6" fill="#1e88e5"/>
+  <text x="188" y="265" text-anchor="middle" fill="#fff" font-weight="700" font-size="16">7–10 ngày</text>
+  <rect x="234" y="244" width="626" height="30" rx="6" fill="#bbdefb"/>
+  <text x="236" y="300" font-size="17" fill="#1565c0">Tưới đẫm, giữ ẩm 7–10 ngày → sau đó giảm hoặc dừng tưới có kiểm soát</text>
+  <text x="236" y="322" font-size="17" fill="#1565c0">(căn cứ độ ẩm đất thực tế và sức khỏe cây)</text>
+  <!-- hàng 3: lân kali qua rễ -->
+  <text x="20" y="378" font-weight="700" font-size="18">Qua rễ</text>
+  <rect x="220" y="360" width="640" height="30" rx="6" fill="#ffe0b2"/>
+  <g fill="#e67e22"><circle cx="330" cy="375" r="11"/><circle cx="540" cy="375" r="11"/><circle cx="750" cy="375" r="11"/></g>
+  <text x="236" y="416" font-size="17" fill="#b26a00">Bổ sung lân + kali qua bộ rễ: tổng cộng 3 lần (vị trí chấm chỉ minh họa số lần)</text>
+  <!-- hàng 4: phun lá 15/10 -> 15/12 -->
+  <text x="20" y="476" font-weight="700" font-size="18">Qua lá</text>
+  <rect x="260" y="458" width="480" height="30" rx="6" fill="#c8e6c9"/>
+  <g fill="#43a047"><circle cx="300" cy="473" r="11"/><circle cx="433" cy="473" r="11"/><circle cx="566" cy="473" r="11"/><circle cx="700" cy="473" r="11"/></g>
+  <g font-size="16" fill="#2e7d32" text-anchor="middle"><text x="260" y="452">15/10</text><text x="740" y="452">15/12</text></g>
+  <text x="236" y="516" font-size="17" fill="#2e7d32">Phun dinh dưỡng hỗ trợ phân hóa mầm hoa qua lá: 4 lần trong 15/10 – 15/12 âm</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20" fill="#263238">
+  <title>Tháp quản lý dịch hại tổng hợp: nền móng là biện pháp canh tác (cây giống sạch bệnh, mái che, thoát nước, cắt tỉa thông thoáng, bón phân cân đối); tiếp theo là biện pháp cơ học và vệ sinh (thu gom bộ phận bệnh, vệ sinh dụng cụ, bẫy dính, bao chùm); tiếp theo là biện pháp sinh học (Trichoderma, Bacillus, bảo vệ thiên địch); trên cùng là thuốc bảo vệ thực vật chỉ khi cần, theo nguyên tắc 4 đúng và đủ thời gian cách ly</title>
+  <rect width="900" height="560" fill="#fbfaf3"/>
+  <text x="450" y="34" text-anchor="middle" font-weight="800" fill="#1b5e20" font-size="22">Ưu tiên từ dưới lên: làm tốt tầng dưới, ít phải dùng tầng trên</text>
+  <!-- tầng 4 (đỉnh) -->
+  <path d="M450 60 L560 170 H340 Z" fill="#ef9a9a"/>
+  <text x="450" y="140" text-anchor="middle" font-weight="800" fill="#7f1d1d" font-size="18">Thuốc BVTV</text>
+  <text x="450" y="162" text-anchor="middle" fill="#7f1d1d" font-size="15">chỉ khi cần</text>
+  <!-- tầng 3 -->
+  <path d="M335 175 H565 L665 275 H235 Z" fill="#a5d6a7"/>
+  <text x="450" y="218" text-anchor="middle" font-weight="800" fill="#1b5e20">Sinh học</text>
+  <text x="450" y="244" text-anchor="middle" font-size="16" fill="#1b5e20">Trichoderma, Bacillus</text>
+  <text x="450" y="264" text-anchor="middle" font-size="16" fill="#1b5e20">bảo vệ thiên địch</text>
+  <!-- tầng 2 -->
+  <path d="M230 280 H670 L770 380 H130 Z" fill="#c5e1a5"/>
+  <text x="450" y="318" text-anchor="middle" font-weight="800" fill="#33691e">Cơ học và vệ sinh vườn</text>
+  <text x="450" y="344" text-anchor="middle" font-size="16" fill="#33691e">thu gom lá, cành, quả bệnh · vệ sinh kéo, dụng cụ</text>
+  <text x="450" y="366" text-anchor="middle" font-size="16" fill="#33691e">bẫy dính vàng/xanh · bao chùm quả</text>
+  <!-- tầng 1 (nền) -->
+  <path d="M125 385 H775 L875 500 H25 Z" fill="#e6ee9c"/>
+  <text x="450" y="420" text-anchor="middle" font-weight="800" fill="#5d4330">Canh tác (nền móng)</text>
+  <text x="450" y="448" text-anchor="middle" font-size="16" fill="#5d4330">cây giống sạch bệnh · nhà màng, mái che · luống, rãnh thoát nước</text>
+  <text x="450" y="472" text-anchor="middle" font-size="16" fill="#5d4330">cắt tỉa thông thoáng · phân hữu cơ hoai mục, bón cân đối, không thừa đạm</text>
+  <!-- chú thích đỉnh -->
+  <g stroke="#7f1d1d" stroke-width="1.5"><path d="M545 110 H640"/></g>
+  <text x="648" y="104" font-weight="700" fill="#7f1d1d" font-size="17">Nguyên tắc 4 đúng</text>
+  <text x="648" y="126" fill="#7f1d1d" font-size="17">đủ thời gian cách ly</text>
+  <text x="648" y="148" fill="#7f1d1d" font-size="17">ghi nhật ký sản xuất</text>
+  <text x="450" y="536" text-anchor="middle" font-size="16" fill="#465d66">Sơ đồ minh họa nguyên tắc quản lý dịch hại tổng hợp theo bài viết.</text>
+</svg>

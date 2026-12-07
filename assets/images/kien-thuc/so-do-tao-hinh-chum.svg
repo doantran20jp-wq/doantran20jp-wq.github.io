@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Bốn bước tạo hình chùm nho mẫu đơn: 1) chùm hoa ban đầu nhiều nhánh; 2) tỉa bỏ phần lớn nhánh hoa phía trên, giữ khoảng 4–5 cm phần cuối chùm; 3) khi quả non 0,5–1 cm tỉa quả, giữ khoảng 50 quả trên 14–15 nhánh; 4) bao chùm bằng túi chuyên dụng</title>
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+    <g id="bud"><circle r="5" fill="#c5e1a5" stroke="#7cb342" stroke-width="1.2"/></g>
+    <g id="berry"><ellipse rx="10" ry="12" fill="#9ccc65" stroke="#558b2f" stroke-width="1.4"/></g>
+  </defs>
+  <rect width="900" height="820" fill="#fbfaf3"/>
+  <g stroke="#d8e6d9" stroke-width="2"><path d="M450 10 V810"/><path d="M10 410 H890"/></g>
+
+  <!-- ===== 1. Chùm hoa ban đầu ===== -->
+  <circle cx="36" cy="40" r="20" fill="#1b5e20"/><text x="36" y="47" text-anchor="middle" fill="#fff" font-weight="800">1</text>
+  <text x="66" y="38" font-weight="800" fill="#1b5e20">Chùm hoa ban đầu</text>
+  <text x="66" y="62" font-size="18" fill="#465d66">nhiều nhánh, dài</text>
+  <path d="M225 80 V370" stroke="#6d8f3c" stroke-width="4"/>
+  <g stroke="#6d8f3c" stroke-width="2.5">
+    <path d="M225 110 L160 130M225 110 L290 130M225 140 L168 158M225 140 L282 158M225 170 L174 186M225 170 L276 186M225 200 L180 214M225 200 L270 214M225 230 L186 242M225 230 L264 242M225 260 L192 270M225 260 L258 270M225 290 L198 298M225 290 L252 298M225 320 L206 326M225 320 L244 326M225 346 L214 352M225 346 L236 352"/>
+  </g>
+  <g>
+    <use href="#bud" x="158" y="130"/><use href="#bud" x="292" y="130"/><use href="#bud" x="166" y="158"/><use href="#bud" x="284" y="158"/><use href="#bud" x="172" y="186"/><use href="#bud" x="278" y="186"/>
+    <use href="#bud" x="178" y="214"/><use href="#bud" x="272" y="214"/><use href="#bud" x="184" y="242"/><use href="#bud" x="266" y="242"/><use href="#bud" x="190" y="270"/><use href="#bud" x="260" y="270"/>
+    <use href="#bud" x="196" y="298"/><use href="#bud" x="254" y="298"/><use href="#bud" x="204" y="326"/><use href="#bud" x="246" y="326"/><use href="#bud" x="212" y="352"/><use href="#bud" x="238" y="352"/><use href="#bud" x="225" y="374"/>
+  </g>
+
+  <!-- ===== 2. Tỉa hoa ===== -->
+  <circle cx="486" cy="40" r="20" fill="#1b5e20"/><text x="486" y="47" text-anchor="middle" fill="#fff" font-weight="800">2</text>
+  <text x="516" y="38" font-weight="800" fill="#1b5e20">Tỉa hoa trước khi xử lý</text>
+  <text x="516" y="62" font-size="18" fill="#465d66">bỏ phần lớn nhánh phía trên</text>
+  <path d="M640 80 V370" stroke="#6d8f3c" stroke-width="4"/>
+  <g stroke="#bdbdbd" stroke-width="2" stroke-dasharray="4 4">
+    <path d="M640 110 L575 130M640 110 L705 130M640 140 L583 158M640 140 L697 158M640 170 L589 186M640 170 L691 186M640 200 L595 214M640 200 L685 214M640 230 L601 242M640 230 L679 242"/>
+  </g>
+  <g stroke="#c62828" stroke-width="3" stroke-linecap="round"><path d="M610 104 l14 14m0 -14 l-14 14M650 134 l14 14m0 -14 l-14 14M610 194 l14 14m0 -14 l-14 14"/></g>
+  <g stroke="#6d8f3c" stroke-width="2.5">
+    <path d="M640 262 L607 272M640 262 L673 272M640 290 L613 298M640 290 L667 298M640 318 L621 326M640 318 L659 326M640 346 L629 352M640 346 L651 352"/>
+  </g>
+  <g>
+    <use href="#bud" x="605" y="272"/><use href="#bud" x="675" y="272"/><use href="#bud" x="611" y="298"/><use href="#bud" x="669" y="298"/><use href="#bud" x="619" y="326"/><use href="#bud" x="661" y="326"/><use href="#bud" x="627" y="352"/><use href="#bud" x="653" y="352"/><use href="#bud" x="640" y="374"/>
+  </g>
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M736 258 V378"/></g>
+  <text x="748" y="310" font-weight="700" fill="#1b5e20">giữ</text>
+  <text x="748" y="334" font-weight="700" fill="#1b5e20">4–5 cm</text>
+  <text x="748" y="356" font-size="17" fill="#1b5e20">cuối chùm</text>
+  <text x="520" y="160" font-size="17" fill="#c62828">cắt bỏ</text>
+
+  <!-- ===== 3. Tỉa quả ===== -->
+  <circle cx="36" cy="450" r="20" fill="#1b5e20"/><text x="36" y="457" text-anchor="middle" fill="#fff" font-weight="800">3</text>
+  <text x="66" y="448" font-weight="800" fill="#1b5e20">Tỉa quả khi quả 0,5–1 cm</text>
+  <text x="66" y="472" font-size="18" fill="#465d66">giữ ≈ 50 quả trên 14–15 nhánh</text>
+  <path d="M225 500 V760" stroke="#6d8f3c" stroke-width="4"/>
+  <g>
+    <use href="#berry" x="200" y="520"/><use href="#berry" x="225" y="514"/><use href="#berry" x="250" y="520"/>
+    <use href="#berry" x="190" y="546"/><use href="#berry" x="214" y="544"/><use href="#berry" x="238" y="544"/><use href="#berry" x="262" y="546"/>
+    <use href="#berry" x="184" y="574"/><use href="#berry" x="208" y="572"/><use href="#berry" x="232" y="572"/><use href="#berry" x="256" y="572"/><use href="#berry" x="268" y="590"/>
+    <use href="#berry" x="188" y="602"/><use href="#berry" x="212" y="600"/><use href="#berry" x="236" y="600"/><use href="#berry" x="258" y="616"/>
+    <use href="#berry" x="194" y="630"/><use href="#berry" x="218" y="628"/><use href="#berry" x="242" y="628"/>
+    <use href="#berry" x="200" y="658"/><use href="#berry" x="224" y="656"/><use href="#berry" x="248" y="656"/>
+    <use href="#berry" x="208" y="686"/><use href="#berry" x="232" y="684"/><use href="#berry" x="220" y="712"/>
+  </g>
+  <g fill="#e0e0e0" stroke="#9e9e9e" stroke-width="1"><circle cx="290" cy="560" r="5"/><circle cx="160" cy="610" r="4"/><circle cx="290" cy="650" r="5"/></g>
+  <g stroke="#c62828" stroke-width="2.5" stroke-linecap="round"><path d="M284 554 l12 12m0 -12 l-12 12M154 604 l12 12m0 -12 l-12 12M284 644 l12 12m0 -12 l-12 12"/></g>
+  <text x="300" y="600" font-size="17" fill="#c62828">bỏ quả nhỏ,</text>
+  <text x="300" y="620" font-size="17" fill="#c62828">méo, chật</text>
+  <text x="225" y="790" text-anchor="middle" font-size="17" fill="#465d66">hình minh họa, không vẽ đủ 50 quả</text>
+
+  <!-- ===== 4. Bao chùm ===== -->
+  <circle cx="486" cy="450" r="20" fill="#1b5e20"/><text x="486" y="457" text-anchor="middle" fill="#fff" font-weight="800">4</text>
+  <text x="516" y="448" font-weight="800" fill="#1b5e20">Bao chùm</text>
+  <text x="516" y="472" font-size="18" fill="#465d66">túi chuyên dụng, đúng thời điểm</text>
+  <path d="M675 496 V520" stroke="#6d8f3c" stroke-width="4"/>
+  <path d="M640 520 H710 L730 740 Q675 770 620 740 Z" fill="#fff8e1" stroke="#c9a227" stroke-width="3"/>
+  <path d="M640 520 Q675 534 710 520" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <rect x="650" y="514" width="50" height="10" rx="3" fill="#c9a227"/>
+  <g opacity=".35"><use href="#berry" x="660" y="590"/><use href="#berry" x="686" y="590"/><use href="#berry" x="650" y="620"/><use href="#berry" x="676" y="620"/><use href="#berry" x="700" y="620"/><use href="#berry" x="662" y="652"/><use href="#berry" x="688" y="652"/><use href="#berry" x="675" y="684"/></g>
+  <text x="675" y="790" text-anchor="middle" font-size="17" fill="#465d66">chăm sóc tiếp tới khi thu hoạch</text>
+</svg>

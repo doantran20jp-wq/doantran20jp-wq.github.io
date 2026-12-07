@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Sơ đồ chăm sóc cây nho sau khi trồng: mắt ghép cao hơn mặt đất, cọc dẫn và dây mềm khi cây cao 25–30 cm, bỏ chồi mọc từ gốc ghép, tưới 2–3 ngày một lần</title>
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+    <g id="leaf"><path d="M0 0 C-30 -10 -44 -34 -30 -48 C-14 -40 -4 -22 0 0Z" fill="#7cb342"/></g>
+  </defs>
+  <rect width="900" height="450" fill="#fbfaf3"/>
+  <!-- dây giàn -->
+  <path d="M60 40 H560" stroke="#90a4ae" stroke-width="4"/>
+  <text x="70" y="30" font-size="18" fill="#465d66">Dây giàn</text>
+  <!-- đất -->
+  <rect x="0" y="330" width="900" height="120" fill="#d9bf93"/>
+  <text x="20" y="320" font-size="18" fill="#5d4330" font-weight="700">Mặt đất</text>
+  <!-- cọc dẫn -->
+  <path d="M340 400 V40" stroke="#c19a6b" stroke-width="7" stroke-linecap="round"/>
+  <!-- rễ -->
+  <g stroke="#6d4c2f" stroke-width="3" fill="none" stroke-linecap="round"><path d="M300 332 L270 382 M300 332 L330 388 M300 336 L300 410 M300 344 L258 352"/></g>
+  <!-- gốc ghép + mắt ghép + thân -->
+  <path d="M300 334 V300" stroke="#5d4330" stroke-width="12" stroke-linecap="round"/>
+  <rect x="286" y="284" width="28" height="18" rx="5" fill="#f2c94c" stroke="#b8860b" stroke-width="1.5"/>
+  <path d="M300 286 C300 230 330 200 338 150" stroke="#7b5a3c" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <use href="#leaf" x="338" y="152"/><use href="#leaf" x="338" y="152" transform="translate(676 0) scale(-1 1)"/>
+  <!-- dây mềm buộc -->
+  <g fill="none" stroke="#e53935" stroke-width="3"><ellipse cx="336" cy="190" rx="13" ry="5"/><ellipse cx="333" cy="230" rx="13" ry="5"/></g>
+  <!-- chồi gốc ghép cần bỏ -->
+  <path d="M300 318 C278 312 262 300 252 286" stroke="#8bc34a" stroke-width="4" fill="none"/>
+  <g stroke="#c62828" stroke-width="4" stroke-linecap="round"><path d="M240 276 L262 298M262 276 L240 298"/></g>
+  <!-- nước -->
+  <g fill="#64b5f6"><path d="M420 300 q8 14 0 20 q-8 -6 0 -20Z"/><path d="M445 286 q8 14 0 20 q-8 -6 0 -20Z"/><path d="M470 300 q8 14 0 20 q-8 -6 0 -20Z"/></g>
+  <!-- kích thước 25–30 cm -->
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M380 152 V282"/></g>
+  <text x="390" y="200" font-weight="700" fill="#1b5e20">25–30 cm:</text>
+  <text x="390" y="226" fill="#1b5e20">bắt đầu dẫn lên giàn</text>
+  <!-- chú thích bên phải -->
+  <g font-size="20">
+    <text x="560" y="96" font-weight="700" fill="#e53935">Dây mềm, buộc lỏng</text>
+    <text x="560" y="120">không thắt chặt thân</text>
+    <text x="560" y="170" font-weight="700" fill="#c19a6b">Que / dây dẫn</text>
+    <text x="560" y="194">định hướng thân lên giàn</text>
+    <text x="560" y="262" font-weight="700" fill="#1565c0">Tưới 2–3 ngày/lần</text>
+    <text x="560" y="286">điều chỉnh theo thời tiết</text>
+  </g>
+  <g font-size="20">
+    <text x="20" y="250" font-weight="700" fill="#c62828">Bỏ chồi mọc</text>
+    <text x="20" y="274" fill="#c62828">từ gốc ghép</text>
+    <text x="330" y="430" font-weight="700" fill="#5d4330">Mắt ghép cao hơn mặt đất</text>
+  </g>
+  <path d="M318 296 C360 300 380 330 410 404" stroke="#5d4330" stroke-width="1.6" fill="none"/>
+  <g stroke="#90a4ae" stroke-width="1.5" fill="none"><path d="M552 92 L352 188"/><path d="M552 166 L346 120"/></g>
+</svg>

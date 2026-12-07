@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Thời vụ trồng nho ở miền Bắc (vụ xuân tháng 2–3, vụ thu tháng 9–10) và khoảng cách cây trên hàng giàn chữ I: 2 m, 3 m hoặc 4 m</title>
+  <rect width="900" height="470" fill="#fbfaf3"/>
+  <!-- ===== Lịch thời vụ ===== -->
+  <text x="20" y="38" font-weight="800" fill="#1b5e20">Thời vụ trồng (miền Bắc)</text>
+  <g font-size="19" text-anchor="middle">
+    <g fill="#e8efe3" stroke="#c5d6c0">
+      <rect x="20" y="58" width="71" height="46"/><rect x="91" y="58" width="71" height="46"/><rect x="162" y="58" width="71" height="46"/><rect x="233" y="58" width="71" height="46"/>
+      <rect x="304" y="58" width="71" height="46"/><rect x="375" y="58" width="71" height="46"/><rect x="446" y="58" width="71" height="46"/><rect x="517" y="58" width="71" height="46"/>
+      <rect x="588" y="58" width="71" height="46"/><rect x="659" y="58" width="71" height="46"/><rect x="730" y="58" width="71" height="46"/><rect x="801" y="58" width="79" height="46"/>
+    </g>
+    <rect x="91" y="58" width="142" height="46" fill="#7cb342"/>
+    <rect x="588" y="58" width="142" height="46" fill="#e0a030"/>
+    <g>
+      <text x="55" y="88">T1</text><text x="126" y="88" fill="#fff" font-weight="700">T2</text><text x="197" y="88" fill="#fff" font-weight="700">T3</text><text x="268" y="88">T4</text>
+      <text x="339" y="88">T5</text><text x="410" y="88">T6</text><text x="481" y="88">T7</text><text x="552" y="88">T8</text>
+      <text x="623" y="88" fill="#fff" font-weight="700">T9</text><text x="694" y="88" fill="#fff" font-weight="700">T10</text><text x="765" y="88">T11</text><text x="840" y="88">T12</text>
+    </g>
+  </g>
+  <text x="162" y="134" text-anchor="middle" font-weight="700" fill="#558b2f">Vụ xuân: tháng 2–3</text>
+  <text x="659" y="134" text-anchor="middle" font-weight="700" fill="#b26a00">Vụ thu: tháng 9–10</text>
+  <!-- ===== Khoảng cách ===== -->
+  <text x="20" y="196" font-weight="800" fill="#1b5e20">Khoảng cách cây trên cùng hàng (giàn chữ I)</text>
+  <text x="20" y="222" font-size="18" fill="#465d66">Cùng một đoạn hàng dài 12 m</text>
+  <!-- 12 m = 720 px, x 150 → 870 ; 60 px / m -->
+  <g stroke="#90a4ae" stroke-width="3"><path d="M150 270 H870M150 350 H870M150 430 H870"/></g>
+  <g font-weight="800" fill="#1b5e20"><text x="20" y="278">2 m</text><text x="20" y="358">3 m</text><text x="20" y="438">4 m</text></g>
+  <g font-size="17" fill="#465d66"><text x="72" y="278">7 cây</text><text x="72" y="358">5 cây</text><text x="72" y="438">4 cây</text></g>
+  <g fill="#7b5a3c" stroke="#fbfaf3" stroke-width="3">
+    <circle cx="150" cy="270" r="11"/><circle cx="270" cy="270" r="11"/><circle cx="390" cy="270" r="11"/><circle cx="510" cy="270" r="11"/><circle cx="630" cy="270" r="11"/><circle cx="750" cy="270" r="11"/><circle cx="870" cy="270" r="11"/>
+    <circle cx="150" cy="350" r="11"/><circle cx="330" cy="350" r="11"/><circle cx="510" cy="350" r="11"/><circle cx="690" cy="350" r="11"/><circle cx="870" cy="350" r="11"/>
+    <circle cx="150" cy="430" r="11"/><circle cx="390" cy="430" r="11"/><circle cx="630" cy="430" r="11"/><circle cx="870" cy="430" r="11"/>
+  </g>
+  <g fill="#7cb342" opacity=".55">
+    <rect x="150" y="256" width="720" height="6" rx="3"/><rect x="150" y="336" width="720" height="6" rx="3"/><rect x="150" y="416" width="720" height="6" rx="3"/>
+  </g>
+  <g font-size="17" fill="#1b5e20" text-anchor="middle"><text x="210" y="300">2 m</text><text x="240" y="380">3 m</text><text x="270" y="460">4 m</text></g>
+  <g stroke="#1b5e20" stroke-width="1.5"><path d="M156 288 H264M156 368 H324M156 448 H384"/></g>
+</svg>

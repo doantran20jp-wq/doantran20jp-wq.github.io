@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Sơ đồ mặt cắt hố trồng nho 50 × 50 × 50 cm và lớp phân lót</title>
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+    <pattern id="mix" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#8d6748"/><circle cx="4" cy="4" r="2" fill="#5d4330"/><circle cx="11" cy="10" r="1.6" fill="#f3efe6"/></pattern>
+  </defs>
+  <rect width="900" height="430" fill="#fbfaf3"/>
+  <rect x="0" y="120" width="900" height="310" fill="#d9bf93"/>
+  <!-- hố 50 x 50 cm: 1 cm = 5 px -->
+  <rect x="130" y="120" width="250" height="250" fill="url(#mix)"/>
+  <rect x="130" y="120" width="250" height="70" fill="#ecdcb9"/>
+  <rect x="130" y="120" width="250" height="250" fill="none" stroke="#5d4330" stroke-width="3" stroke-dasharray="9 7"/>
+  <!-- cây giống -->
+  <g stroke="#6d4c2f" stroke-linecap="round" fill="none"><path d="M255 160 V40" stroke-width="7"/><path d="M255 160 L232 182M255 160 L276 184M255 162 V186M242 172 L224 176M266 172 L286 170" stroke-width="2.5"/></g>
+  <g fill="#7cb342"><ellipse cx="232" cy="48" rx="24" ry="12"/><ellipse cx="280" cy="62" rx="22" ry="11"/></g>
+  <text x="12" y="110" fill="#5d4330" font-weight="700">Mặt luống</text>
+  <!-- kích thước -->
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M134 392 H376"/><path d="M100 124 V366"/></g>
+  <text x="255" y="420" text-anchor="middle" font-weight="700" fill="#1b5e20">Rộng 50 cm × dài 50 cm</text>
+  <text x="88" y="240" text-anchor="end" font-weight="700" fill="#1b5e20">Sâu</text>
+  <text x="88" y="266" text-anchor="end" font-weight="700" fill="#1b5e20">50 cm</text>
+  <!-- chú thích -->
+  <g stroke="#263238" stroke-width="2"><path d="M382 152 H420"/><path d="M382 280 H420"/></g>
+  <text x="430" y="146" font-weight="700">Lớp đất sạch phủ trên</text>
+  <text x="430" y="172">rễ non không chạm phân</text>
+  <text x="430" y="252" font-weight="700">Đất trộn đều phân lót</text>
+  <text x="430" y="280">• 8–10 kg phân chuồng hoai mục</text>
+  <text x="452" y="306">hoặc ≈ 3 kg hữu cơ vi sinh</text>
+  <text x="430" y="332">• ≈ 0,5 kg supe lân</text>
+  <text x="430" y="366" fill="#b23b3b" font-weight="700">Không dùng phân chuồng chưa hoai</text>
+</svg>

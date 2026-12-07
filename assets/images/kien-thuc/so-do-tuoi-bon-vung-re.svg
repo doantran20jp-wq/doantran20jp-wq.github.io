@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Sơ đồ tưới nhỏ giọt và bón phân vào vùng rễ hoạt động: nước qua bộ lọc, đường ống tới đầu nhỏ giọt ở từng gốc; kiểm tra độ ẩm ở vùng rễ chứ không chỉ trên mặt đất; phân rải đều trong vùng rễ, không bón sát thân</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#1565c0"/></marker>
+    <radialGradient id="wet" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="#64b5f6" stop-opacity=".55"/><stop offset="1" stop-color="#64b5f6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="470" fill="#fbfaf3"/>
+  <!-- hệ thống: bộ lọc -> ống -->
+  <rect x="24" y="96" width="120" height="58" rx="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2.5"/>
+  <text x="84" y="132" text-anchor="middle" font-weight="700" fill="#1565c0" font-size="19">Bộ lọc</text>
+  <path d="M144 125 H190 V236 H860" stroke="#1e88e5" stroke-width="6" fill="none"/>
+  <text x="560" y="128" font-size="17" fill="#1565c0">Kiểm tra ống, đầu tưới, bộ lọc,</text>
+  <text x="560" y="150" font-size="17" fill="#1565c0">áp lực nước để các gốc nhận nước đều</text>
+  <!-- đất -->
+  <rect x="0" y="250" width="900" height="220" fill="#d9bf93"/>
+  <!-- hai cây -->
+  <g id="tree">
+    <ellipse cx="430" cy="320" rx="150" ry="70" fill="url(#wet)"/>
+    <ellipse cx="430" cy="318" rx="140" ry="62" fill="none" stroke="#5d4330" stroke-width="2" stroke-dasharray="7 6"/>
+    <path d="M430 250 V80" stroke="#7b5a3c" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="430" cy="70" rx="110" ry="22" fill="#7cb342"/>
+    <g stroke="#6d4c2f" stroke-width="3" fill="none" stroke-linecap="round"><path d="M430 252 L380 300 M430 252 L486 304 M430 256 V340 M410 280 L350 290 M452 282 L520 296 M396 312 L360 352 M466 316 L500 356"/></g>
+    <!-- đầu nhỏ giọt -->
+    <circle cx="400" cy="236" r="6" fill="#0d47a1"/><circle cx="460" cy="236" r="6" fill="#0d47a1"/>
+    <g fill="#64b5f6"><path d="M400 244 q6 10 0 15 q-6 -5 0 -15Z"/><path d="M460 244 q6 10 0 15 q-6 -5 0 -15Z"/></g>
+    <!-- phân rải đều vùng rễ, cách thân -->
+    <g fill="#8d6748"><circle cx="330" cy="262" r="5"/><circle cx="350" cy="266" r="5"/><circle cx="372" cy="262" r="5"/><circle cx="488" cy="262" r="5"/><circle cx="510" cy="266" r="5"/><circle cx="530" cy="262" r="5"/><circle cx="560" cy="266" r="5"/><circle cx="300" cy="266" r="5"/></g>
+    <g stroke="#c62828" stroke-width="4" stroke-linecap="round"><path d="M418 262 L442 286M442 262 L418 286"/></g>
+  </g>
+  <!-- chú thích -->
+  <g stroke="#263238" stroke-width="1.6" fill="none"><path d="M580 300 L660 300"/><path d="M466 244 L660 196"/><path d="M445 278 L520 410"/><path d="M300 270 L200 330"/></g>
+  <text x="666" y="296" font-weight="700" fill="#1b5e20">Vùng rễ hoạt động</text>
+  <text x="666" y="320" font-size="18">kiểm tra độ ẩm ở đây,</text>
+  <text x="666" y="342" font-size="18">không chỉ nhìn mặt đất</text>
+  <text x="666" y="190" font-weight="700" fill="#1565c0">Nhỏ giọt từng gốc</text>
+  <text x="526" y="420" font-weight="700" fill="#c62828">Không bón sát thân cây</text>
+  <text x="30" y="350" font-weight="700" fill="#5d4330">Phân rải đều</text>
+  <text x="30" y="374" font-size="18" fill="#5d4330">trong vùng rễ,</text>
+  <text x="30" y="396" font-size="18" fill="#5d4330">không dồn một chỗ</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Sơ đồ mặt cắt ngang hàng nho: mái che mưa phía trên, cột giàn chữ I, dây tạo tán chính cao 1–1,1 m tính từ mặt đất tại gốc, ống tưới đến từng gốc, nước mưa từ mái thoát ra rãnh</title>
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#1565c0"/></marker>
+  </defs>
+  <rect width="900" height="460" fill="#fbfaf3"/>
+  <!-- đất + luống -->
+  <rect x="0" y="380" width="900" height="80" fill="#d9bf93"/>
+  <path d="M250 380 L262 352 Q450 330 638 352 L650 380 Z" fill="#b98f5e"/>
+  <!-- mái che -->
+  <path d="M180 120 L450 50 L720 120" fill="none" stroke="#90caf9" stroke-width="10" stroke-linejoin="round"/>
+  <g stroke="#78909c" stroke-width="6"><path d="M200 116 V380"/><path d="M700 116 V380"/></g>
+  <text x="450" y="36" text-anchor="middle" font-weight="700" fill="#1565c0">Mái che mưa</text>
+  <!-- nước mưa thoát ra ngoài -->
+  <g fill="none" stroke="#1565c0" stroke-width="2.5" marker-end="url(#a)"><path d="M176 126 Q150 200 150 300"/><path d="M724 126 Q750 200 750 300"/></g>
+  <g font-size="17" fill="#1565c0" text-anchor="middle"><text x="96" y="236">nước mưa</text><text x="96" y="258">thoát ra rãnh,</text><text x="96" y="280">không đổ</text><text x="96" y="302">vào gốc</text>
+  <text x="808" y="236">nước mưa</text><text x="808" y="258">thoát ra rãnh</text></g>
+  <!-- cột giàn chữ I + xà ngang -->
+  <path d="M450 380 V176" stroke="#78909c" stroke-width="8"/>
+  <path d="M320 176 H580" stroke="#78909c" stroke-width="7" stroke-linecap="round"/>
+  <!-- dây tạo tán chính (nhìn dọc hàng: chấm) -->
+  <g fill="#455a64"><circle cx="420" cy="176" r="7"/><circle cx="480" cy="176" r="7"/></g>
+  <!-- cây nho: thân + tán -->
+  <path d="M432 380 C432 300 436 230 446 180" stroke="#7b5a3c" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <g fill="#7cb342" opacity=".9"><ellipse cx="450" cy="160" rx="150" ry="26"/></g>
+  <!-- ống tưới -->
+  <path d="M262 372 H638" stroke="#1e88e5" stroke-width="4"/>
+  <g fill="#64b5f6"><path d="M418 362 q6 10 0 15 q-6 -5 0 -15Z"/><path d="M446 362 q6 10 0 15 q-6 -5 0 -15Z"/></g>
+  <!-- kích thước 1–1,1 m -->
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M362 182 V374"/></g>
+  <text x="352" y="266" text-anchor="end" font-weight="700" fill="#1b5e20">1–1,1 m</text>
+  <text x="352" y="290" text-anchor="end" fill="#1b5e20" font-size="18">tính từ mặt đất</text>
+  <text x="352" y="312" text-anchor="end" fill="#1b5e20" font-size="18">tại gốc cây</text>
+  <!-- chú thích -->
+  <g stroke="#263238" stroke-width="1.6"><path d="M492 176 L560 130"/><path d="M330 372 L300 420"/><path d="M455 300 L520 300"/></g>
+  <text x="566" y="126" font-weight="700">Dây tạo tán chính</text>
+  <text x="300" y="442" text-anchor="middle" font-weight="700" fill="#1e88e5">Ống tưới đến từng gốc</text>
+  <text x="526" y="306" font-size="18">Cột giàn chữ I</text>
+</svg>

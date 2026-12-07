@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Sơ đồ cây giống nho đạt chuẩn: cây giâm cành cao 35–40 cm, cây ghép cao 25–30 cm tính từ mắt ghép</title>
+  <defs>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+    <g id="bud"><ellipse rx="7" ry="5" fill="#8bc34a" stroke="#558b2f" stroke-width="1.5"/></g>
+    <g id="leaf"><path d="M0 0 C-30 -10 -44 -34 -30 -48 C-14 -40 -4 -22 0 0Z" fill="#7cb342"/></g>
+  </defs>
+  <rect width="900" height="450" fill="#fbfaf3"/>
+  <line x1="450" y1="20" x2="450" y2="430" stroke="#d8e6d9" stroke-width="2"/>
+  <!-- ===== Cây giâm cành ===== -->
+  <text x="225" y="40" text-anchor="middle" font-weight="800" fill="#1b5e20">Cây giâm cành</text>
+  <rect x="20" y="340" width="410" height="90" fill="#d9bf93"/>
+  <g stroke="#6d4c2f" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M230 340 L200 392 M230 340 L262 396 M230 344 L230 410 M230 352 L188 360 M230 356 L276 370 M214 372 L190 404 M246 380 L272 414"/>
+  </g>
+  <path d="M230 342 V160" stroke="#7b5a3c" stroke-width="10" stroke-linecap="round"/>
+  <use href="#bud" x="238" y="300"/><use href="#bud" x="222" y="262"/><use href="#bud" x="238" y="224"/><use href="#bud" x="222" y="188"/>
+  <use href="#leaf" x="230" y="162"/><use href="#leaf" x="230" y="162" transform="translate(460 0) scale(-1 1)"/>
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M110 164 V336"/></g>
+  <text x="100" y="244" text-anchor="end" font-weight="700" fill="#1b5e20">35–40</text>
+  <text x="100" y="270" text-anchor="end" font-weight="700" fill="#1b5e20">cm</text>
+  <g stroke="#263238" stroke-width="1.8"><path d="M248 244 H300"/><path d="M262 402 H300"/></g>
+  <text x="306" y="238" font-weight="700">3–5 mắt</text>
+  <text x="306" y="262" font-weight="700">mầm khỏe</text>
+  <text x="306" y="396">Rễ tốt,</text>
+  <text x="306" y="420">không thối</text>
+  <!-- ===== Cây ghép ===== -->
+  <text x="675" y="40" text-anchor="middle" font-weight="800" fill="#1b5e20">Cây ghép</text>
+  <rect x="470" y="340" width="410" height="90" fill="#d9bf93"/>
+  <g stroke="#6d4c2f" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M680 340 L650 392 M680 340 L712 396 M680 344 L680 410 M680 352 L638 360 M680 356 L726 370"/>
+  </g>
+  <path d="M680 342 V282" stroke="#5d4330" stroke-width="12" stroke-linecap="round"/>
+  <path d="M680 270 V170" stroke="#7b5a3c" stroke-width="9" stroke-linecap="round"/>
+  <rect x="666" y="266" width="28" height="18" rx="5" fill="#f2c94c" stroke="#b8860b" stroke-width="1.5"/>
+  <use href="#bud" x="688" y="236"/><use href="#bud" x="672" y="202"/>
+  <use href="#leaf" x="680" y="172"/><use href="#leaf" x="680" y="172" transform="translate(1360 0) scale(-1 1)"/>
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M570 174 V272"/></g>
+  <text x="560" y="214" text-anchor="end" font-weight="700" fill="#1b5e20">25–30</text>
+  <text x="560" y="240" text-anchor="end" font-weight="700" fill="#1b5e20">cm</text>
+  <path d="M572 275 H660" stroke="#1b5e20" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <g stroke="#263238" stroke-width="1.8"><path d="M698 275 H740"/><path d="M688 314 H740"/></g>
+  <text x="746" y="270" font-weight="700">Mắt ghép</text>
+  <text x="746" y="294">liền tốt</text>
+  <text x="746" y="320">Gốc ghép</text>
+  <text x="560" y="300" text-anchor="end" fill="#1b5e20" font-size="17">từ mắt ghép</text>
+  <text x="560" y="322" text-anchor="end" fill="#1b5e20" font-size="17">đến ngọn</text>
+</svg>

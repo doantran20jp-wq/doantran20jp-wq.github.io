@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Bốn bước tạo hình cây nho năm đầu: 1) cây 7 lá thật, bấm ngọn trên lá thứ 5; 2) chọn một chồi khỏe đổi ngọn, nuôi thân lên giàn; 3) tới dây tạo tán 1–1,1 m bấm ngọn lần hai, chọn hai tay cành cấp một về hai phía; 4) cành cấp hai mọc đều trên hai tay cành</title>
+  <defs>
+    <g id="lf"><path d="M0 0 C16 -6 30 -2 38 8 C26 14 10 12 0 0Z" fill="#7cb342"/></g>
+    <g id="lfl"><path d="M0 0 C-16 -6 -30 -2 -38 8 C-26 14 -10 12 0 0Z" fill="#7cb342"/></g>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+  </defs>
+  <rect width="900" height="820" fill="#fbfaf3"/>
+  <g stroke="#d8e6d9" stroke-width="2"><path d="M450 10 V810"/><path d="M10 410 H890"/></g>
+
+  <!-- ===== Bước 1 ===== -->
+  <g>
+    <circle cx="36" cy="40" r="20" fill="#1b5e20"/><text x="36" y="47" text-anchor="middle" fill="#fff" font-weight="800">1</text>
+    <text x="66" y="38" font-weight="800" fill="#1b5e20">Cây đủ 7 lá thật</text>
+    <text x="66" y="62" font-size="18" fill="#465d66">bấm ngọn trên lá thứ 5</text>
+    <rect x="20" y="360" width="410" height="40" fill="#d9bf93"/>
+    <path d="M200 360 V112" stroke="#7b5a3c" stroke-width="7" stroke-linecap="round"/>
+    <use href="#lf" x="200" y="330"/><use href="#lfl" x="200" y="296"/><use href="#lf" x="200" y="262"/><use href="#lfl" x="200" y="228"/><use href="#lf" x="200" y="194"/>
+    <g opacity=".45"><use href="#lfl" x="200" y="160"/><use href="#lf" x="200" y="128"/></g>
+    <g stroke="#c62828" stroke-width="4" stroke-linecap="round"><path d="M176 178 H224"/></g>
+    <text x="232" y="172" font-weight="700" fill="#c62828" font-size="19">bấm ở đây</text>
+    <text x="60" y="270" font-size="18" fill="#465d66">giữ 5 lá</text>
+    <g stroke="#1b5e20" stroke-width="2" marker-start="url(#d)" marker-end="url(#d)"><path d="M130 190 V340"/></g>
+  </g>
+
+  <!-- ===== Bước 2 ===== -->
+  <g>
+    <circle cx="486" cy="40" r="20" fill="#1b5e20"/><text x="486" y="47" text-anchor="middle" fill="#fff" font-weight="800">2</text>
+    <text x="516" y="38" font-weight="800" fill="#1b5e20">Đổi ngọn</text>
+    <text x="516" y="62" font-size="18" fill="#465d66">chọn 1 chồi khỏe, nuôi thân lên giàn</text>
+    <rect x="470" y="360" width="410" height="40" fill="#d9bf93"/>
+    <path d="M520 110 H860" stroke="#90a4ae" stroke-width="4"/>
+    <text x="864" y="102" text-anchor="end" font-size="16" fill="#465d66">dây giàn</text>
+    <path d="M650 360 V192" stroke="#7b5a3c" stroke-width="7" stroke-linecap="round"/>
+    <use href="#lf" x="650" y="330"/><use href="#lfl" x="650" y="296"/><use href="#lf" x="650" y="262"/><use href="#lfl" x="650" y="228"/>
+    <path d="M650 196 C656 170 664 150 666 118" stroke="#8bc34a" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <use href="#lf" x="663" y="140"/>
+    <path d="M650 214 C634 206 626 200 618 192" stroke="#8bc34a" stroke-width="4" fill="none"/>
+    <g stroke="#c62828" stroke-width="3.5" stroke-linecap="round"><path d="M606 182 L624 200M624 182 L606 200"/></g>
+    <text x="690" y="150" font-weight="700" fill="#558b2f" font-size="19">chồi khỏe</text>
+    <text x="690" y="172" fill="#558b2f" font-size="19">làm ngọn mới</text>
+    <text x="520" y="250" fill="#c62828" font-size="17">chồi yếu</text>
+    <text x="520" y="270" fill="#c62828" font-size="17">bỏ</text>
+  </g>
+
+  <!-- ===== Bước 3 ===== -->
+  <g>
+    <circle cx="36" cy="450" r="20" fill="#1b5e20"/><text x="36" y="457" text-anchor="middle" fill="#fff" font-weight="800">3</text>
+    <text x="66" y="448" font-weight="800" fill="#1b5e20">Tới dây tạo tán: bấm ngọn lần 2</text>
+    <text x="66" y="472" font-size="18" fill="#465d66">chọn 2 tay cành cấp một về hai phía</text>
+    <rect x="20" y="770" width="410" height="40" fill="#d9bf93"/>
+    <path d="M30 560 H420" stroke="#90a4ae" stroke-width="4"/>
+    <path d="M225 770 V566" stroke="#7b5a3c" stroke-width="8" stroke-linecap="round"/>
+    <path d="M225 566 C190 558 140 558 60 556" stroke="#7b5a3c" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M225 566 C260 558 310 558 390 556" stroke="#7b5a3c" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g fill="#5d4330"><path d="M48 556 l12 -6 v12Z"/><path d="M402 556 l-12 -6 v12Z"/></g>
+    <g stroke="#1b5e20" stroke-width="2" marker-start="url(#d)" marker-end="url(#d)"><path d="M300 568 V764"/></g>
+    <text x="312" y="664" font-weight="700" fill="#1b5e20">1–1,1 m</text>
+    <text x="60" y="600" font-size="18" fill="#5d4330">tay cành cấp một</text>
+    <text x="250" y="600" font-size="18" fill="#5d4330">tay cành cấp một</text>
+    <text x="40" y="700" font-size="17" fill="#465d66">uốn từ từ khi cành</text>
+    <text x="40" y="720" font-size="17" fill="#465d66">còn mềm, buộc vừa</text>
+  </g>
+
+  <!-- ===== Bước 4 ===== -->
+  <g>
+    <circle cx="486" cy="450" r="20" fill="#1b5e20"/><text x="486" y="457" text-anchor="middle" fill="#fff" font-weight="800">4</text>
+    <text x="516" y="448" font-weight="800" fill="#1b5e20">Tạo cành cấp hai, hoàn thiện tán</text>
+    <text x="516" y="472" font-size="17" fill="#465d66">nhìn từ trên: cành đều, không chồng chéo</text>
+    <!-- nhìn từ trên: tay cành ngang, cành cấp hai vuông góc 2 bên -->
+    <path d="M500 640 H860" stroke="#7b5a3c" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="680" cy="640" r="11" fill="#5d4330"/>
+    <g stroke="#8bc34a" stroke-width="4" stroke-linecap="round">
+      <path d="M520 640 V560M550 640 V720M580 640 V560M610 640 V720M640 640 V560M720 640 V720M750 640 V560M780 640 V720M810 640 V560M840 640 V720"/>
+      <path d="M520 640 V720M550 640 V560M580 640 V720M610 640 V560M640 640 V720M720 640 V560M750 640 V720M780 640 V560M810 640 V720M840 640 V560"/>
+    </g>
+    <text x="680" y="760" text-anchor="middle" font-size="18" fill="#5d4330">gốc cây (thân chính)</text>
+    <text x="680" y="790" text-anchor="middle" font-weight="700" fill="#1b5e20" font-size="19">Số cành cấp hai: xem bảng bên dưới</text>
+    <text x="500" y="540" font-size="17" fill="#558b2f">cành cấp hai</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#263238">
+  <title>Sơ đồ mặt cắt luống mai rùa, rãnh và mương thoát nước</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#1565c0"/></marker>
+    <marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#1b5e20"/></marker>
+  </defs>
+  <rect width="900" height="400" fill="#fbfaf3"/>
+  <rect x="0" y="230" width="900" height="170" fill="#d9bf93"/>
+  <!-- mương bao -->
+  <path d="M800 230 L806 282 L854 282 L860 230 Z" fill="#fbfaf3"/>
+  <path d="M804 266 L855 266 L854 282 L806 282 Z" fill="#9fd0f0"/>
+  <!-- nước trong rãnh -->
+  <rect x="380" y="224" width="60" height="6" fill="#9fd0f0"/>
+  <rect x="0" y="224" width="60" height="6" fill="#9fd0f0"/>
+  <rect x="760" y="224" width="40" height="6" fill="#9fd0f0"/>
+  <!-- luống mai rùa -->
+  <path d="M60 230 L72 180 Q220 146 368 180 L380 230 Z" fill="#b98f5e"/>
+  <path d="M440 230 L452 180 Q600 146 748 180 L760 230 Z" fill="#b98f5e"/>
+  <text x="600" y="214" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Mặt luống hình mai rùa</text>
+  <!-- cây nho -->
+  <g stroke="#6d4c2f" stroke-width="7" stroke-linecap="round"><path d="M220 156 V70"/><path d="M600 156 V70"/></g>
+  <g fill="#7cb342"><ellipse cx="220" cy="58" rx="70" ry="20"/><ellipse cx="600" cy="58" rx="70" ry="20"/></g>
+  <!-- mũi tên thoát nước -->
+  <g fill="none" stroke="#1565c0" stroke-width="3" marker-end="url(#a)">
+    <path d="M196 140 Q130 130 94 172"/><path d="M244 140 Q310 130 346 172"/>
+    <path d="M576 140 Q510 130 474 172"/><path d="M624 140 Q690 130 726 172"/>
+  </g>
+  <text x="410" y="112" text-anchor="middle" fill="#1565c0" font-weight="700">Nước thoát</text>
+  <text x="410" y="136" text-anchor="middle" fill="#1565c0" font-weight="700">về hai bên rãnh</text>
+  <!-- cao luống -->
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M36 184 V226"/></g>
+  <text x="10" y="264" font-weight="700" fill="#1b5e20">Cao 30–50 cm</text>
+  <!-- rộng luống -->
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M64 330 H376"/></g>
+  <text x="220" y="362" text-anchor="middle" font-weight="700" fill="#1b5e20">Rộng luống ≈ 2,5 m</text>
+  <!-- rãnh -->
+  <g stroke="#1b5e20" stroke-width="2.5" marker-start="url(#d)" marker-end="url(#d)"><path d="M383 252 H437"/></g>
+  <text x="410" y="284" text-anchor="middle" font-weight="700" fill="#1b5e20">Rãnh</text>
+  <text x="410" y="308" text-anchor="middle" fill="#1b5e20">40–50 cm</text>
+  <!-- mương -->
+  <text x="892" y="318" text-anchor="end" font-weight="700" fill="#1b5e20">Mương bao ≈ 40 cm</text>
+  <text x="892" y="344" text-anchor="end" fill="#1b5e20">sâu hơn rãnh</text>
+  <text x="892" y="370" text-anchor="end" fill="#1b5e20">20–30 cm</text>
+</svg>
