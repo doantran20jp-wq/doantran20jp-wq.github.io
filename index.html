@@ -51,14 +51,27 @@
       <div class="wrap hdr__in">
         <a class="logo" href="#top" aria-label="Nông Trại Nho Sạch Sông Lô — về đầu trang">
           <img src="assets/images/logo-nong-trai-nho.jpg" alt="" width="58" height="58">
-          <span><b>Nông Trại Nho Sạch Sông Lô</b></span>
+          <span><b>Nông Trại<br>Nho Sạch Sông Lô</b></span>
         </a>
         <button class="burger" id="burger" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
         <nav class="nav" id="nav" aria-label="Điều hướng chính">
-          <a href="#gioi-thieu">Câu chuyện</a>
-          <a href="nguoi-sang-lap.html">Người sáng lập</a>
-          <a href="#giong-nho">Giống nho</a>
-          <a href="#kien-thuc">Kiến thức</a>
+          <div class="nav__group">
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-intro">Giới thiệu</button>
+            <div class="nav__submenu" id="nav-intro">
+              <a href="#gioi-thieu">Nông Trại Nho Sạch Sông Lô</a>
+              <a href="nguoi-sang-lap.html">Người sáng lập</a>
+              <a href="#danh-gia">Đánh giá của khách</a>
+            </div>
+          </div>
+          <div class="nav__group">
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-services">Dịch vụ</button>
+            <div class="nav__submenu" id="nav-services">
+              <a href="#tham-quan">Tham quan trải nghiệm tại nông trại</a>
+              <a href="#giong-nho">Cây nho giống</a>
+              <a href="#tu-van">Tư vấn, chuyển giao kỹ thuật</a>
+            </div>
+          </div>
+          <a href="#kien-thuc">Kỹ thuật chăm sóc nho</a>
           <a href="#lien-he">Liên hệ</a>
           <a class="btn btn--gold" href="tel:0968905547"><svg aria-hidden="true"><use href="#i-phone"/></svg>0968 905 547</a>
         </nav>
@@ -237,7 +250,7 @@
         <div class="wrap know">
           <div class="know__intro rv">
             <p class="kicker">Cùng nhau chăm vườn</p>
-            <h2 id="knowledge-title">Kiến thức trồng &amp; chăm sóc nho</h2>
+            <h2 id="knowledge-title">Kỹ thuật chăm sóc nho</h2>
             <p class="lead">Với hơn 6 năm trực tiếp trồng, chăm sóc, nghiên cứu và thực hành các kỹ thuật sản xuất nho, Nông Trại Nho Sạch Sông Lô đã từng bước tích lũy được những kiến thức và kinh nghiệm thực tế trong quá trình canh tác, đặc biệt đối với giống nho mẫu đơn.</p>
             <details class="more">
               <summary><span class="open">Đọc thêm +</span><span class="less">Thu gọn −</span></summary>
@@ -260,22 +273,109 @@
         </div>
       </section>
 
-      <!-- Phần "Cảm nhận của khách" sẽ thêm khi có lời khách thật (tên, nơi ở, ảnh nếu có). -->
 
       <!-- 8. Mời ghé thăm -->
-      <section class="visit" aria-labelledby="visit-title">
+      <section class="visit" id="tham-quan" aria-labelledby="visit-title">
         <img src="assets/images/kien-thuc/nho-ha-den-chin.jpg" alt="" loading="lazy">
         <div class="wrap">
           <div class="visit__in rv">
-            <p class="kicker">Mời ghé thăm vườn</p>
-            <h2 id="visit-title">Tận mắt ngắm giàn nho, tận tay hái chùm quả</h2>
-            <p>Theo mùa nho, tất cả các ngày trong tuần. Quý khách vui lòng gọi trước khi đến, đặc biệt khi đi theo đoàn.</p>
-            <div class="visit__hours">
-              <div><b>7:00 – 11:00</b><span>Buổi sáng</span></div>
-              <div><b>13:00 – 18:00</b><span>Buổi chiều</span></div>
-            </div>
+            <h2 id="visit-title">Mời bạn đến thăm vườn nho</h2>
+            <p class="visit__tag">Tận mắt ngắm giàn nho, tận tay hái chùm quả</p>
+            <p>Nông trại mở cửa theo mùa nho, tất cả các ngày trong tuần. Quý khách vui lòng liên hệ trước khi đến tham quan, đặc biệt khi đi theo đoàn.</p>
+            <div class="visit__hours"><span>Buổi sáng 7:00 – 11:00</span><span>Buổi chiều 13:00 – 18:00</span></div>
             <a class="btn btn--gold" href="tel:0968905547"><svg aria-hidden="true"><use href="#i-phone"/></svg>Gọi đặt lịch: 0968 905 547</a>
           </div>
+        </div>
+      </section>
+
+      <!-- CHỜ CHỦ DỰ ÁN: nội dung các gói tư vấn -->
+      <!-- Đánh giá lấy nguyên văn từ Google Maps 07/12/2026 theo yêu cầu Chủ dự án -->
+      <section class="sec reviews" id="danh-gia" aria-labelledby="reviews-title">
+        <div class="wrap">
+          <div class="center-head">
+            <p class="kicker">Đánh giá trên Google Maps</p>
+            <h2 id="reviews-title">Khách nói về nông trại</h2>
+            <p class="reviews__rating"><span class="reviews__stars" aria-label="5 sao">★★★★★</span> 4,5/5 · 40 đánh giá trên Google</p>
+          </div>
+          <div class="reviews__grid">
+            <article class="review-card" tabindex="0">
+              <div class="review-card__photos">
+                <a class="review-card__photo review-card__photo--main" href="assets/images/danh-gia/huyen1.jpg" aria-label="Xem ảnh 1 của Huyen Nguyen"><img src="assets/images/danh-gia/huyen1.jpg" alt="Ảnh khách Huyen Nguyen chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/huyen2.jpg" aria-label="Xem ảnh 2 của Huyen Nguyen"><img src="assets/images/danh-gia/huyen2.jpg" alt="Ảnh khách Huyen Nguyen chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/huyen3.jpg" aria-label="Xem ảnh 3 của Huyen Nguyen"><img src="assets/images/danh-gia/huyen3.jpg" alt="Ảnh khách Huyen Nguyen chụp tại vườn nho" loading="lazy"></a>
+              </div>
+              <div class="review-card__body">
+                <div class="reviews__stars" aria-label="5 sao">★★★★★</div>
+                <blockquote>Đến với nông trại nho điều tuyệt vời nhất là các bé nhà mình được tự tay hái và chọn những chùm nho xinh xắn.Được thưởng thức những trái nho ngay tại vườn và có cả nước ép nho siêu ngon😋
+Vườn rộng không gian thoải mái trong lành đáng để cho gia đình đến trải nghiệm ạ</blockquote>
+                <div class="review-card__meta"><span><strong>Huyen Nguyen</strong><br>2 năm trước</span><span class="review-card__google">Google</span></div>
+              </div>
+            </article>
+            <article class="review-card" tabindex="0">
+              <div class="review-card__photos">
+                <a class="review-card__photo review-card__photo--main" href="assets/images/danh-gia/tran1.jpg" aria-label="Xem ảnh 1 của Bảo Trân (bắp)"><img src="assets/images/danh-gia/tran1.jpg" alt="Ảnh khách Bảo Trân (bắp) chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/tran2.jpg" aria-label="Xem ảnh 2 của Bảo Trân (bắp)"><img src="assets/images/danh-gia/tran2.jpg" alt="Ảnh khách Bảo Trân (bắp) chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/tran3.jpg" aria-label="Xem ảnh 3 của Bảo Trân (bắp)"><img src="assets/images/danh-gia/tran3.jpg" alt="Ảnh khách Bảo Trân (bắp) chụp tại vườn nho" loading="lazy"></a>
+              </div>
+              <div class="review-card__body">
+                <div class="reviews__stars" aria-label="5 sao">★★★★★</div>
+                <blockquote>rất nhiệt tình, có hướng dẫn, quy định đầy đủ. Trái cây xanh, sạch, không gian thoải mái, còn có cả khu thuê đồ chụp ảnh. Nói chung là đáng đi</blockquote>
+                <div class="review-card__meta"><span><strong>Bảo Trân (bắp)</strong><br>một năm trước</span><span class="review-card__google">Google</span></div>
+              </div>
+            </article>
+            <article class="review-card" tabindex="0">
+              <div class="review-card__photos">
+                <a class="review-card__photo review-card__photo--main" href="assets/images/danh-gia/ha2.jpg" aria-label="Xem ảnh 1 của Vũ Hà Ori"><img src="assets/images/danh-gia/ha2.jpg" alt="Ảnh khách Vũ Hà Ori chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/ha1.jpg" aria-label="Xem ảnh 2 của Vũ Hà Ori"><img src="assets/images/danh-gia/ha1.jpg" alt="Ảnh khách Vũ Hà Ori chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/ha3.jpg" aria-label="Xem ảnh 3 của Vũ Hà Ori"><img src="assets/images/danh-gia/ha3.jpg" alt="Ảnh khách Vũ Hà Ori chụp tại vườn nho" loading="lazy"></a>
+              </div>
+              <div class="review-card__body">
+                <div class="reviews__stars" aria-label="5 sao">★★★★★</div>
+                <blockquote>Nếu bạn chưa thể đi Ninh Thuận tham quan vườn nho thì nên đến Nhân Đạo - Sông Lô - Vĩnh Phúc nhé! Trải nghiệm rất tuyệt vời</blockquote>
+                <div class="review-card__meta"><span><strong>Vũ Hà Ori</strong><br>3 năm trước</span><span class="review-card__google">Google</span></div>
+              </div>
+            </article>
+            <article class="review-card" tabindex="0">
+              <div class="review-card__photos">
+                <a class="review-card__photo review-card__photo--main" href="assets/images/danh-gia/ly4.jpg" aria-label="Xem ảnh 1 của Nguyen Khanh Ly"><img src="assets/images/danh-gia/ly4.jpg" alt="Ảnh khách Nguyen Khanh Ly chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/ly2.jpg" aria-label="Xem ảnh 2 của Nguyen Khanh Ly"><img src="assets/images/danh-gia/ly2.jpg" alt="Ảnh khách Nguyen Khanh Ly chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/ly3.jpg" aria-label="Xem ảnh 3 của Nguyen Khanh Ly"><img src="assets/images/danh-gia/ly3.jpg" alt="Ảnh khách Nguyen Khanh Ly chụp tại vườn nho" loading="lazy"></a>
+              </div>
+              <div class="review-card__body">
+                <div class="reviews__stars" aria-label="5 sao">★★★★★</div>
+                <blockquote>Mình đi hôm khá nóng vườn ít quả nên nhỏ ok lắm ạ, sạch sẽ. Nho ngọt và chụo ảnh lên cũng xinh</blockquote>
+                <div class="review-card__meta"><span><strong>Nguyen Khanh Ly</strong><br>một năm trước</span><span class="review-card__google">Google</span></div>
+              </div>
+            </article>
+            <article class="review-card" tabindex="0">
+              <div class="review-card__photos">
+                <a class="review-card__photo review-card__photo--main" href="assets/images/danh-gia/nam2.jpg" aria-label="Xem ảnh 1 của Nguyễn Thành Nam"><img src="assets/images/danh-gia/nam2.jpg" alt="Ảnh khách Nguyễn Thành Nam chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/nam1.jpg" aria-label="Xem ảnh 2 của Nguyễn Thành Nam"><img src="assets/images/danh-gia/nam1.jpg" alt="Ảnh khách Nguyễn Thành Nam chụp tại vườn nho" loading="lazy"></a>
+                <a class="review-card__photo" href="assets/images/danh-gia/nam3.jpg" aria-label="Xem ảnh 3 của Nguyễn Thành Nam"><img src="assets/images/danh-gia/nam3.jpg" alt="Ảnh khách Nguyễn Thành Nam chụp tại vườn nho" loading="lazy"></a>
+              </div>
+              <div class="review-card__body">
+                <div class="reviews__stars" aria-label="5 sao">★★★★★</div>
+                <blockquote>Vườn rộng, nho ngọt
+Bạn có thể mua cây giống ở đây</blockquote>
+                <div class="review-card__meta"><span><strong>Nguyễn Thành Nam</strong><br>4 tháng trước</span><span class="review-card__google">Google</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="reviews__more"><a class="btn btn--outline" href="https://maps.app.goo.gl/PhK6g1sTc9egJLgK6" target="_blank" rel="noopener">Xem tất cả đánh giá trên Google Maps</a></div>
+        </div>
+      </section>
+      <dialog class="review-lightbox" aria-label="Xem ảnh đánh giá">
+        <button class="review-lightbox__close" type="button" aria-label="Đóng">✕</button>
+        <button class="review-lightbox__prev" type="button" aria-label="Ảnh trước">‹</button>
+        <img src="" alt="">
+        <button class="review-lightbox__next" type="button" aria-label="Ảnh tiếp theo">›</button>
+      </dialog>
+      <section class="sec" id="tu-van" aria-labelledby="consult-title">
+        <div class="wrap">
+          <p class="kicker">Dịch vụ</p>
+          <h2 id="consult-title">Tư vấn, chuyển giao kỹ thuật</h2>
+          <p class="lead">Nông trại nhận tư vấn và chuyển giao kỹ thuật trồng, chăm sóc nho cho bà con và các vườn mới. Thông tin các gói tư vấn đang được cập nhật — vui lòng gọi để được tư vấn trực tiếp.</p>
+          <a class="btn btn--gold" href="tel:0968905547">Gọi tư vấn: 0968 905 547</a>
         </div>
       </section>
 
@@ -320,7 +420,7 @@
             <img class="foot__logo" src="assets/images/logo-nong-trai.jpg" alt="Logo Nông Trại Nho Sạch Sông Lô" width="150" height="150" loading="lazy">
             <p style="max-width:380px;margin:0">Nho sạch từ tâm, ngọt lành từ đất. Nông Trại Nho Sạch Sông Lô — nơi kết nối những người yêu cây nho.</p>
           </div>
-          <div><h4>Khám phá</h4><ul><li><a href="#gioi-thieu">Câu chuyện</a></li><li><a href="nguoi-sang-lap.html">Người sáng lập</a></li><li><a href="#giong-nho">Giống nho</a></li><li><a href="#anh-vuon">Ảnh vườn</a></li><li><a href="#kien-thuc">Kiến thức</a></li><li><a href="#lien-he">Liên hệ</a></li></ul></div>
+          <div><h4>Khám phá</h4><ul><li><a href="#gioi-thieu">Nông trại</a></li><li><a href="nguoi-sang-lap.html">Người sáng lập</a></li><li><a href="#tham-quan">Tham quan</a></li><li><a href="#danh-gia">Đánh giá</a></li><li><a href="#giong-nho">Cây nho giống</a></li><li><a href="#tu-van">Tư vấn kỹ thuật</a></li><li><a href="#anh-vuon">Ảnh vườn</a></li><li><a href="#kien-thuc">Kỹ thuật chăm sóc nho</a></li><li><a href="#lien-he">Liên hệ</a></li></ul></div>
           <div><h4>Liên hệ</h4><ul>
             <li class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg><address>Thôn Đại Nghĩa - Xã Hải Lựu - Tỉnh Phú Thọ</address></li>
             <li class="ic"><svg aria-hidden="true"><use href="#i-map"/></svg><a href="https://maps.app.goo.gl/YBAtjeHqCwk2dTDj6" target="_blank" rel="noopener">Chỉ đường Google Maps</a></li>

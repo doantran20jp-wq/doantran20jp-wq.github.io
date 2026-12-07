@@ -58,6 +58,19 @@ h2 { font-size: clamp(1.9rem, 1.4rem + 2vw, 3rem); color: var(--vine); }
 .nav a:not(.btn):hover::after, .nav a.is-active::after { width: 100%; }
 .hdr.solid .nav a:not(.btn) { color: var(--ink); }
 .nav .btn { min-height: 48px; padding: 0 22px; color: #22180a; font-size: 1.05rem; }
+/* Menu con */
+.nav { gap: 20px; }
+.nav__group { position: relative; }
+.nav__toggle { position: relative; display: inline-flex; align-items: center; gap: 7px; padding: 0; border: 0; background: transparent; color: #fff; font: inherit; font-size: 1.08rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.nav__toggle::before { content: ""; position: absolute; left: 0; bottom: -6px; width: 0; height: 2px; background: var(--gold); transition: .25s; }
+.nav__toggle:hover::before, .nav__toggle.is-active::before { width: 100%; }
+.nav__toggle::after { content: ""; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); }
+.hdr.solid .nav__toggle { color: var(--ink); }
+.nav__submenu { display: none; position: absolute; top: 100%; left: -16px; min-width: 300px; padding: 12px 8px 8px; background: #fff; border-radius: 8px; box-shadow: var(--shadow); }
+.nav__group:not(.is-dismissed):hover .nav__submenu, .nav__group:not(.is-dismissed):focus-within .nav__submenu, .nav__group.is-open .nav__submenu { display: block; }
+.nav .nav__submenu a, .hdr.solid .nav .nav__submenu a { display: block; padding: 9px 12px; color: var(--vine); font-size: .95rem; white-space: nowrap; border-radius: 6px; }
+.nav .nav__submenu a:hover, .nav .nav__submenu a:focus-visible { background: var(--cream); }
+.nav .nav__submenu a::after { display: none; }
 .burger { display: none; width: 46px; height: 46px; border: 0; border-radius: 12px; background: rgba(255, 255, 255, .15); color: #fff; cursor: pointer; }
 .hdr.solid .burger { background: var(--cream); color: var(--vine); }
 .burger svg { width: 24px; height: 24px; }
@@ -173,11 +186,48 @@ details.more[open] summary .less { display: inline; }
 .visit > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .visit::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(18, 46, 26, .93) 0%, rgba(18, 46, 26, .78) 45%, rgba(18, 46, 26, .2) 100%); z-index: 1; }
 .visit__in { position: relative; z-index: 2; max-width: 560px; }
-.visit h2 { color: #fff; margin-bottom: 18px; }
-.visit .kicker { color: var(--gold-soft); }
-.visit__hours { display: flex; gap: 30px; margin: 26px 0 34px; flex-wrap: wrap; }
-.visit__hours b { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--gold-soft); }
-.visit__hours span { font-size: .86rem; opacity: .85; }
+.visit h2 { color: #fff; margin-bottom: 8px; }
+.visit__tag { font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem, 1rem + .8vw, 1.6rem); color: var(--gold-soft); margin: 0 0 18px; }
+.visit__hours { display: flex; gap: 8px; margin: 26px 0 34px; flex-wrap: wrap; }
+.visit__hours span { padding: 7px 12px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; background: rgba(12,30,18,.45); font-size: .86rem; }
+
+/* Đánh giá của khách */
+.reviews { background: var(--cream); }
+.reviews__rating { margin: 14px 0 0; color: var(--vine); }
+.reviews__stars { color: #b88712; letter-spacing: .12em; font-size: 1.15rem; }
+.reviews__grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; }
+.review-card { --tilt-x: 0deg; --tilt-y: 0deg; flex: 0 1 calc((100% - 52px) / 3); min-width: 0; border-radius: 10px; background: #fff; box-shadow: 0 8px 24px rgba(20,50,20,.12); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s cubic-bezier(.2,.8,.2,1); }
+.review-card:hover, .review-card:focus-within, .review-card:focus-visible, .review-card.is-lifted { transform: perspective(900px) translateY(-14px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) scale(1.03); box-shadow: 0 30px 60px -12px rgba(20,50,20,.35), 0 18px 36px -18px rgba(0,0,0,.3); }
+.review-card:focus-visible { outline: 3px solid var(--vine-2); outline-offset: 4px; }
+.review-card__photos { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; overflow: hidden; border-radius: 10px 10px 0 0; }
+.review-card__photo { display: block; aspect-ratio: 2 / 1; overflow: hidden; }
+.review-card__photo--main { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+.review-card__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.2,.8,.2,1); }
+.review-card:hover .review-card__photo--main img, .review-card:focus-within .review-card__photo--main img, .review-card:focus-visible .review-card__photo--main img, .review-card.is-lifted .review-card__photo--main img { transform: scale(1.06); }
+.review-card__body { padding: 22px; }
+.review-card blockquote { margin: 12px 0 20px; white-space: pre-line; }
+.review-card__meta { display: flex; align-items: end; justify-content: space-between; gap: 12px; color: var(--muted); font-size: .88rem; }
+.review-card__meta strong { color: var(--vine); }
+.review-card__google { font-weight: 700; color: #477355; }
+.reviews__more { margin-top: 42px; text-align: center; }
+.review-lightbox { width: 100%; height: 100%; max-width: none; max-height: none; padding: 50px 64px; border: 0; background: transparent; overflow: visible; }
+.review-lightbox[open] { display: flex; align-items: center; justify-content: center; gap: 16px; }
+.review-lightbox::backdrop { background: rgba(0,0,0,.88); }
+.review-lightbox img { max-width: min(100%, 1100px); max-height: 85vh; object-fit: contain; }
+.review-lightbox button { flex: none; border: 0; background: rgba(255,255,255,.18); color: #fff; width: 44px; height: 44px; border-radius: 50%; font-size: 2rem; line-height: 1; cursor: pointer; }
+.review-lightbox__close { position: absolute; right: 20px; top: 15px; font-size: 1.3rem !important; }
+@media (max-width: 980px) { .review-card { flex-basis: calc((100% - 26px) / 2); } }
+@media (max-width: 640px) {
+  .reviews__grid { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding: 18px 8px 32px; }
+  .review-card { flex: 0 0 85%; scroll-snap-align: center; }
+  .review-lightbox { padding: 55px 8px; gap: 4px; }
+  .review-lightbox img { max-width: calc(100% - 88px); }
+  .reviews__more .btn { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .review-card, .review-card__photo img { transition: none; }
+  .review-card:hover, .review-card:focus-within, .review-card:focus-visible, .review-card.is-lifted, .review-card:hover .review-card__photo--main img, .review-card:focus-within .review-card__photo--main img, .review-card:focus-visible .review-card__photo--main img, .review-card.is-lifted .review-card__photo--main img { transform: none; }
+}
 
 /* Liên hệ */
 .contact { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 28px; }
@@ -366,7 +416,14 @@ details.more[open] summary .less { display: inline; }
 @media (max-width: 1120px) {
   .burger { display: grid; place-items: center; }
   .nav { position: fixed; inset: 84px 0 auto; flex-direction: column; align-items: stretch; gap: 0; background: #fff; padding: 10px 20px 24px; box-shadow: 0 20px 30px rgba(0, 0, 0, .12); display: none; }
-  .nav.open { display: flex; }
+  .nav.open { display: flex; max-height: calc(100vh - 84px); overflow-y: auto; }
+  .nav__toggle, .hdr.solid .nav__toggle { width: 100%; padding: 14px 0; color: var(--ink); border-bottom: 1px solid var(--line); }
+  .nav__toggle::before { display: none; }
+  .nav__submenu, .nav__group:not(.is-dismissed):hover .nav__submenu, .nav__group:not(.is-dismissed):focus-within .nav__submenu { display: block; position: static; min-width: 0; padding: 0 0 0 18px; box-shadow: none; }
+  .nav .nav__submenu a, .hdr.solid .nav .nav__submenu a { padding: 10px 0; color: var(--vine) !important; }
+  html:not(.js) .nav__toggle { color: #fff; }
+  html:not(.js) .nav__submenu { background: transparent; }
+  html:not(.js) .nav .nav__submenu a { color: #fff !important; }
   .nav a:not(.btn) { color: var(--ink) !important; padding: 14px 0; border-bottom: 1px solid var(--line); }
   .nav a:not(.btn)::after { display: none; }
   .nav .btn { margin-top: 16px; }
